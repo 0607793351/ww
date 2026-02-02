@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\demo\\demo by willow\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EEBB0DD4-320D-C275-4078-3423931BA73C}|Assembly-CSharp.csproj|e:\\demo\\demo by willow\\assets\\00-scripts c#\\titletext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEBB0DD4-320D-C275-4078-3423931BA73C}|Assembly-CSharp.csproj|solutionrelative:assets\\00-scripts c#\\titletext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEBB0DD4-320D-C275-4078-3423931BA73C}|Assembly-CSharp.csproj|E:\\demo\\demo by willow\\assets\\02-art\\sprites\\\u540A\u706F\u811A\u672C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEBB0DD4-320D-C275-4078-3423931BA73C}|Assembly-CSharp.csproj|solutionrelative:assets\\02-art\\sprites\\\u540A\u706F\u811A\u672C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEBB0DD4-320D-C275-4078-3423931BA73C}|Assembly-CSharp.csproj|E:\\demo\\demo by willow\\assets\\00-scripts c#\\openingsequencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEBB0DD4-320D-C275-4078-3423931BA73C}|Assembly-CSharp.csproj|solutionrelative:assets\\00-scripts c#\\openingsequencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u540A\u706F\u811A\u672C.cs",
+              "DocumentMoniker": "E:\\demo\\demo by willow\\Assets\\02-Art\\sprites\\\u540A\u706F\u811A\u672C.cs",
+              "RelativeDocumentMoniker": "Assets\\02-Art\\sprites\\\u540A\u706F\u811A\u672C.cs",
+              "ToolTip": "E:\\demo\\demo by willow\\Assets\\02-Art\\sprites\\\u540A\u706F\u811A\u672C.cs",
+              "RelativeToolTip": "Assets\\02-Art\\sprites\\\u540A\u706F\u811A\u672C.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T12:52:53.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "openingSequenceController.cs",
+              "DocumentMoniker": "E:\\demo\\demo by willow\\Assets\\00-Scripts C#\\openingSequenceController.cs",
+              "RelativeDocumentMoniker": "Assets\\00-Scripts C#\\openingSequenceController.cs",
+              "ToolTip": "E:\\demo\\demo by willow\\Assets\\00-Scripts C#\\openingSequenceController.cs",
+              "RelativeToolTip": "Assets\\00-Scripts C#\\openingSequenceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T12:48:41.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TitleText.cs",
+              "DocumentMoniker": "E:\\demo\\demo by willow\\Assets\\00-Scripts C#\\TitleText.cs",
+              "RelativeDocumentMoniker": "Assets\\00-Scripts C#\\TitleText.cs",
+              "ToolTip": "E:\\demo\\demo by willow\\Assets\\00-Scripts C#\\TitleText.cs",
+              "RelativeToolTip": "Assets\\00-Scripts C#\\TitleText.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T15:23:17.977Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
